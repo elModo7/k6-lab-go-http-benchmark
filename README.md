@@ -81,7 +81,7 @@ For fair comparison use the same VUS, DURATION and N per pair. Repeat at VUS=1, 
 
 Compare `http_reqs` (RPS), `http_req_duration` (especially p95/p99), and `http_req_failed` (threshold <1%). The highest useful RPS is the highest sustained rate meeting your latency and error requirements, not merely the largest number.
 
-## Expected trade-offs (hypotheses, not benchmark results)
+## Expected trade-offs
 
 - Lightweight inline work may beat the pool due to queue and channel overhead.
 - With a single request, prime parallelism may reduce latency, since up to 8 workers can execute at once.
