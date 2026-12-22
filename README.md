@@ -1,7 +1,7 @@
 <img width="557" height="313" alt="icon" src="https://github.com/user-attachments/assets/0e360972-8b15-47e8-96bf-3cf5bda0c3e2" />
 
 
-# Go HTTP Benchmark Lab
+# k6 - Go HTTP Benchmark Lab
 
 A small, hands-on lab I built for developers who are new to k6 and want to learn how to benchmark HTTP endpoints in Go.
 
